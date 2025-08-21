@@ -1,0 +1,130 @@
+/* Paleta rosa monocromática */
+:root {
+  --rosa-claro: #FCE4EC;
+  --rosa-medio: #F8BBD0;
+  --rosa-vivo: #EC407A;
+  --rosa-escuro: #880E4F;
+  --texto: #4A0040;
+  /*:root define variaveis de cores para sem usadas no css, facilitando o código*/
+}
+
+/* Reset básico */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /*remove bases e preenchimentos, assim tudo começa limpo*/
+}
+
+/* Corpo da página */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--rosa-claro);
+  color: var(--texto);
+  line-height: 1.6;
+  padding: 20px;
+  /*line height melhora a legibilidade, enquanto o padding cria um espaço interno da borda da página*/
+}
+
+/* Cabeçalho */
+header {
+  background-color: var(--rosa-vivo);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  /*border radius, arredonda as bordas do conteudo.
+  margim bottom cria um espaço abaixo para separar do conteudo*/
+}
+
+/* Títulos */
+h1, h2, h3 {
+  color: var(--rosa-escuro);
+  margin-bottom: 10px;
+}
+
+/* Seções */
+section {
+  background-color: var(--rosa-medio);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 6px rgba(136, 14, 79, 0.2);
+}
+
+/* Listas */
+ul, ol {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+dl dt {
+  font-weight: bold;
+  color: var(--rosa-escuro);
+}
+dl dd {
+  margin-bottom: 10px;
+}
+
+/* Imagens e mídias */
+img, video, audio {
+  display: block;
+  margin: 15px auto;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(136, 14, 79, 0.2);
+}
+
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  
+}
+th, td {
+  border: 1px solid var(--rosa-escuro);
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background-color: var(--rosa-vivo);
+  color: white;
+}
+td {
+  background-color: var(--rosa-claro);
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+input, textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid var(--rosa-escuro);
+  border-radius: 5px;
+  background-color: #fff0f5;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--rosa-vivo);
+  box-shadow: 0 0 5px var(--rosa-vivo);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: var(--rosa-escuro);
+  color: white;
+  border-radius: 8px;
+  margin-top: 40px;
+}
